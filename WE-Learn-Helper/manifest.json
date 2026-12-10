@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "WE Learn 听力答案助手",
+  "version": "1.0.1",
+  "description": "在 WE Learn 课件中标记已下发的参考选项，支持逐题核对与隐藏。",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "WE Learn 听力助手" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://welearn.sflep.com/student/StudyCourse.aspx*",
+        "https://welearn.sflep.com/student/studycourse.aspx*"
+      ],
+      "js": ["panel.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://centercourseware.sflep.com/*"],
+      "all_frames": true,
+      "world": "MAIN",
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

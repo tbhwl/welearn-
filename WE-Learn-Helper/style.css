@@ -1,0 +1,17 @@
+et-choice > .wrapper > ol > li[data-wlh-correct] {
+  box-shadow: inset 0 -2px #13854c !important;
+}
+et-choice > .wrapper > ol > li[data-wlh-correct]::after {
+  content: attr(data-wlh-correct) !important;
+  display: inline-block !important;
+  position: static !important;
+  margin: 2px 0 2px 8px !important;
+  padding: 2px 8px !important;
+  border: 1px solid #70bf94 !important;
+  border-radius: 6px !important;
+  background: #e0f8e9 !important;
+  color: #075431 !important;
+  font: 600 14px/1.45 system-ui, sans-serif !important;
+  white-space: normal !important;
+  pointer-events: none !important;
+}
